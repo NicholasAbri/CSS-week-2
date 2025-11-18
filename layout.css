@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    height: 50px;
+    background-color: gray;
+    margin-bottom: 20px;
+}
+
+.hero {
+    height: 400px;
+    background-color: gray;
+}
+
+#container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.item {
+    margin-top: 20px;
+    height: 300px;
+    width: 550px;
+    background-color: gray;
+}
+
+.footer {
+    height: 70px;
+    background-color: gray;
+    margin-top: 15px;
+}
